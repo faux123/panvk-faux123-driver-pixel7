@@ -144,7 +144,7 @@ On v0.10.0:
 - My feature validator, 66 checks, each run as written and deliberately broken:
   64 proven, 2 not offered. The stock driver proves 49 of them.
 - **Giana Sisters: Twisted Dreams** through
-  [GameNative-Mali](https://github.com/faux123/GameNative-Mali/releases)
+  GameNative-Mali (retired in favor of upstream [GameNative](https://github.com/utkarshdalal/GameNative/releases))
   (Direct3D 11, DXVK `1.12-sarek`, BC texture emulation set to **None**): title,
   menus, and the start of level 1-1, with a clean picture at about 48 frames a
   second. The package was imported through the app's **Driver Manager**.
@@ -198,9 +198,10 @@ The same driver is released for each device I own, each in its own repository: [
 
 **Read this first: you need an app that can load it.** Most driver pickers
 were written for Adreno and refuse or ignore a Mali package.
-[GameNative-Mali](https://github.com/faux123/GameNative-Mali/releases) can import
-it from version 1.2.1-mali.11: open **Driver Manager**, import the zip, then
-select it for a game under **Graphics**.
+Upstream [GameNative](https://github.com/utkarshdalal/GameNative/releases) (1.4.3 and newer)
+can import it natively: open **Driver Manager**, import the zip, then select it for a game
+under **Graphics**. See [PanVK emulator settings](https://canonspike.com/drivers/settings/)
+for recommended settings.
 
 1. Download `panvk_faux123_<version>.adpkg.zip` from
    [Releases](../../releases). Do not unzip it.
